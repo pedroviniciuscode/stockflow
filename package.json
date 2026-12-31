@@ -1,0 +1,28 @@
+
+{
+  "name": "stockflow",
+  "version": "1.0.0",
+  "description": "API REST para gerenciamento de produtos, categorias e movimentações de estoque.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mysql",
+    "api-rest",
+    "stock-management"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.15"
+  }
+}
